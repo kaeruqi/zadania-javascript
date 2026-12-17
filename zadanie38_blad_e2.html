@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Bladowski Z38_e2</title>
+ <style>
+ #demo_bladowski {
+ color: red;
+ font-size: 40px;
+ }
+</style>
+</head>
+<body align="center">
+ <div style="font-size:1cm;color:red;">Bladowski</div><br>
+ <div style="font-size:12mm;color:green;"> Pojęcie rozdzielczość ekranu/monitora to liczba pikseli wyświetlanych w poziomie i w pionie, zapisywana jako dwie wartości  </div><br>
+ <div style="font-size:50px;color:blue;"> Pojęcie szerokość/wysokość ekranu przeglądarki w pikselach to wymiary obszaru roboczego wewnątrz okna przeglądarki, w którym wyświetlana jest strona internetowa</div><br>
+
+ <p id="demo_bladowski"></p>
+
+<script>
+ var w = window.innerWidth;
+ var h = window.innerHeight;
+ var x = document.getElementById("demo_bladowski");
+ x.innerHTML = "szerokość przeglądarki: " + w + ", wysokość: " + h + ".";
+</script>
+
+</body>
+</html>
+<!-- Bladowski Z38_e2_JS -->

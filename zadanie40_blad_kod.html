@@ -1,0 +1,24 @@
+<textarea cols="80" rows="30">
+    <!DOCTYPE html>
+<html lang="pl-PL">
+<meta charset="UTF-8">
+<title>Bladowski Z40_JS</title>
+<body>
+<div style="color:red;font-size:50px;">
+ <script language="JavaScript">
+var x=prompt("podaj argument x=","");
+ var x_blad=parseFloat(x);
+ document.write("wykonał Bladowski<br>");
+ document.write("czytany argument x="+x_blad+"<br>");
+ function f_blad(x_blad) {
+ if(x_blad>=1) {return 1;}
+ if((x_blad>-2)&&(x_blad<1)) {return x_blad*x_blad;}
+ if(x_blad<=-2) {return 4;}
+ }
+ document.write("wartość funkcji f(x)="+f_blad(x_blad).toFixed(2)+"<br>");
+ </script>
+</div>
+</body>
+</html>
+<!-- Bladowski Z40_JS -->
+</textarea>

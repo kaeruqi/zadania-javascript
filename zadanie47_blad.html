@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Zadanie 47</title>
+</head>
+<body>
+    <script>
+        let liczba_bla = Number(prompt("Wpisz dowolną liczbę:"));
+
+        let i_b;
+        let koniec_petli_bla = 11;
+        let wielkosc_liter_bla = 40;
+
+        document.write("ilość wykonania pętli = " + koniec_petli_bla + "<br>");
+        document.write("wielkość liter = " + wielkosc_liter_bla + "px<br>");
+        document.write("nazwisko - Bladowski, imię - Jan<br><br>");
+
+        if (liczba_bla % 2 == 0) {
+            for (i_b = 1; i_b <= koniec_petli_bla; i_b++) {
+                document.write("<span style='color: blue; font-size: "
+                    + wielkosc_liter_bla + "px;'>Bladowski</span><br>");
+            }
+        } else {
+            for (i_b = 1; i_b <= koniec_petli_bla; i_b++) {
+                document.write("<span style='color: green; font-size: "
+                    + wielkosc_liter_bla + "px;'>Jan</span><br>");
+            }
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,34 @@
+<textarea cols="110" rows="40">
+    <!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Zadanie 46</title>
+</head>
+
+<body>
+
+    <script>
+        let koniec_petli_bla = 11;
+        let wielkosc_liter_bla = 40;
+
+        document.write("Ilość wykonania pętli = " + koniec_petli_bla + "<br>");
+        document.write("Wielkość liter = " + wielkosc_liter_bla + "px<br><br>");
+
+        for (let i_b = 1; i_b <= koniec_petli_bla; i_b++) {
+
+            if (i_b % 2 != 0) {
+                document.write("<p style='font-size: " + wielkosc_liter_bla + "px;'>Bladowski</p>");
+            }
+            else {
+                document.write("<p style='font-size: " + wielkosc_liter_bla + "px;'>Jan</p>");
+            }
+
+        }
+    </script>
+
+</body>
+
+</html>
+</textarea>

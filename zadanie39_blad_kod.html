@@ -1,0 +1,20 @@
+<textarea cols="80" rows="30">
+    <body align="left">
+
+<div style="color:green;font-size:15mm">MENU</div><br><br><br><br>
+<div style="color:red;font-size:15mm">1.CZERWONY</div>
+<div style="color:blue;font-size:15mm">2.NIEBIESKI</div>
+<input type="button" name="bladowski" value="Oblicz" onclick="fun_bla()" />
+ <script>
+ function fun_bla() {
+ var x_bla = prompt("Podaj kolor", "");
+ if(x_bla == 1 || x_bla.toLowerCase() == "czerwony") {
+document.write('<h1 style="color:red;">wczytałeś kolor czerwony</h1><br>');
+}
+ else if(x_bla == 2 || x_bla.toLowerCase() == "niebieski") {
+document.write('<h1 style="color:blue">wczytałeś kolor niebieski</h1><br>');
+}
+}
+</script>
+</body>
+</textarea>

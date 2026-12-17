@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="utf-8">
+    <title>Sprawdzenie danych Bladowski</title>
+</head>
+
+<body>
+    <div style="color:red;font-size:30px;">
+        <script>
+            do {
+                var liczba1 = prompt("Podaj bok a:");
+                var a_bla = parseFloat(liczba1);
+                var liczba2 = prompt("Podaj bok b:");
+                var b_bla = parseFloat(liczba2);
+                var liczba3 = prompt("Podaj bok c:");
+                var c_bla = parseFloat(liczba3);
+            }
+            while (
+                !(a_bla > 0 && b_bla > 0 && c_bla > 0 && a_bla + b_bla > c_bla && a_bla + c_bla > b_bla && b_bla + c_bla > a_bla)
+            );
+            document.write("Boki a, b, c spelniaja wymagania trojkata.");
+        </script>
+    </div>
+</body>
+
+</html>

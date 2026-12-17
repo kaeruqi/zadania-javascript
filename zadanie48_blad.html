@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+
+<head>
+    <title>Sprawdzenie danych Bladowski</title>
+    <meta charset="utf-8">
+</head>
+
+<body>
+    <div style="color:red;font-size:50px;">
+        <script language="JavaScript">
+
+            do {
+                var liczba1 = prompt("Wysokość trójkąta =", "");
+                var h_bla = parseFloat(liczba1);
+            }
+            while (h_bla <= 0);
+
+            do {
+                var liczba1 = prompt("Podstawa trójkąta =", "");
+                var a_bla = parseFloat(liczba1);
+            }
+            while (!(a_bla > 0));
+
+            var Pole = a_bla * h_bla / 2;
+
+            document.write("Pole = " + Pole.toFixed(2) + " cm^2" + "<br>");
+
+        </script>
+    </div>
+</body>
+
+</html>
